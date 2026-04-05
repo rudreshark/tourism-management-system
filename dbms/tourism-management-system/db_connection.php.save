@@ -1,0 +1,7 @@
+$host = 'localhost'; // 'localhost' tells PHP to use the Socket, not the Port
+$user = 'root';
+$password = 'rudresh'; 
+$database = 'tourism_db';
+
+// Leave the port out or set it to default
+$conn = new mysqli($host, $user, $password, $database);
